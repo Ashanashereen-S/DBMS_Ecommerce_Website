@@ -1,0 +1,10 @@
+*{box-sizing:border-box}body{margin:0;background:#f4f6fb;color:#202638;font-family:Arial,sans-serif}
+header{padding:24px 6%;background:#26385b;color:white}header h1{margin:0 0 6px}header p{margin:0;color:#d8e0f2}
+main{padding:28px 6%;display:grid;grid-template-columns:3fr 1fr;gap:24px}.single{display:block;max-width:900px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.card,aside,section{background:white;border-radius:12px;padding:18px;box-shadow:0 3px 14px #17213a12}
+.card h3{margin:12px 0 8px}.tag{font-size:12px;background:#e8edfa;padding:5px 8px;border-radius:12px}
+.muted{color:#70798b;font-size:14px}input{padding:9px;border:1px solid #ccd2df;border-radius:6px;margin:5px 4px 5px 0;max-width:100%}
+button,.button{display:inline-block;background:#385ca8;color:white;border:0;border-radius:7px;padding:10px 14px;text-decoration:none;cursor:pointer}
+aside a{display:block;margin:12px 0}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px;border-bottom:1px solid #e5e8ef}
+@media(max-width:750px){main{grid-template-columns:1fr}}
